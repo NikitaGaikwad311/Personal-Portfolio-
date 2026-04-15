@@ -1,1 +1,2 @@
-# Personal-Portfolio-
+mkdir portfolio-project
+cd portfolio-project
